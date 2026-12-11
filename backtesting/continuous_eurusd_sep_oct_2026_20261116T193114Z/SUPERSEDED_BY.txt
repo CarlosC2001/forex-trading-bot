@@ -1,0 +1,6 @@
+PRELIMINARY OUTPUT — SUPERSEDED
+
+Use the final reproducible run at:
+backtesting/continuous_eurusd_sep_oct_2026_20261116T194223Z/
+
+This earlier run completed with the same simulated trades, but its monthly equity drawdown was sampled and its gross-P/L labels were not yet corrected. It is retained for audit traceability and should not be used as the final report.

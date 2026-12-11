@@ -1,0 +1,19 @@
+{
+  "server": "ICMarketsSC-Demo",
+  "symbol": "GBPUSD",
+  "source": "CALENDARIO PARA PREFLIGHT EN VIVO DE UNA ÚNICA PRUEBA DEMO. La sesión del lunes 23/11 en el servidor abarca desde el domingo 22/11 a las 22:01 UTC hasta el lunes 23/11 a las 21:59 UTC. La apertura del lunes 23/11 a las 22:01 UTC inicia la sesión siguiente. Se conservan las sesiones GMT+2 de la Especificación GBPUSD de MT5 aportada el 23/11. https://www.icmarkets.sc/en/trading-pricing/trading-hours. La tabla del aviso del 11/11 aportada por el usuario indica cierre únicamente de JAPAN_SHARES el 23/11. https://www.ic.com/blog/japan-labour-thanksgiving-day-holiday-trading-schedule-2026/. Los cortes del lunes 23 y martes 24 a las 22:00 UTC registran una unidad de referencia ordinaria por fecha. El triple ordinario del miércoles 25 a las 22:00 UTC y las sesiones excepcionales de EE. UU. del 26 y 27 quedan fuera de la cobertura. Los multiplicadores excepcionales de GBPUSD que pudieran afectar los rollovers del 23 o 24 siguen sin confirmarse. https://www.icmarkets.sc/en/trading-pricing/swap-rates y https://www.ic.com/blog/us-thanksgiving-day-holiday-trading-schedule-2026/. Una entrada durante la sesión activa del lunes puede cruzar el rollover del 23. Debe pasar el cálculo conservador con la reserva, el equity, la cotización y el SL vigentes, dentro del límite del 0,25 %. La vigencia de 24 horas sigue anclada en el cotejo documental registrado.",
+  "verified_at_utc": "2026-11-23T18:54:25Z",
+  "valid_from_utc": "2026-11-22T22:01:00Z",
+  "valid_until_utc": "2026-11-25T00:00:00Z",
+  "periods_utc": [
+    ["2026-11-22T22:01:00Z", "2026-11-23T21:59:00Z", "open"],
+    ["2026-11-23T21:59:00Z", "2026-11-23T22:01:00Z", "daily_break"],
+    ["2026-11-23T22:01:00Z", "2026-11-24T21:59:00Z", "open"],
+    ["2026-11-24T21:59:00Z", "2026-11-24T22:01:00Z", "daily_break"],
+    ["2026-11-24T22:01:00Z", "2026-11-25T00:00:00Z", "open"]
+  ],
+  "rollovers_utc": [
+    ["2026-11-23T22:00:00Z", 1],
+    ["2026-11-24T22:00:00Z", 1]
+  ]
+}

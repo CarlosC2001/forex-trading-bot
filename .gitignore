@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Datos privados y estados de ejecución
+*.sqlite
+*.sqlite3
+*.db
+*.claimed
+*_state*.json
+pending_orders*.json
+risk_data*.json
+signal_state*.json
+
+# Historiales de operaciones
+signals.csv
+trades.csv
+broker_positions_analysis*.csv
+
+# Registros y respaldos
+*.log
+*.bak
+
+# Herramientas de desarrollo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Backtesting: datos y resultados generados
+backtesting/*.csv
+backtesting/**/*.csv
+backtesting/*.json
+backtesting/**/*.json
+backtesting/**/*.jsonl
+backtesting/**/*.sqlite*
+backtesting/**/*.partial/
+
+# Evidencias y estados internos de MT5
+multiinstrument_demo/MULTI_DEMO_PROFILE.json
+multiinstrument_demo/evidencia*.json
+multiinstrument_demo/historial*.json
+multiinstrument_demo/observacion*.jsonl
+
+# Copias de seguridad
+*.bak
+*.bak_*
+
+# Resultados locales de diagnósticos
+backtesting/diagnostics/**/stdout.txt
+backtesting/diagnostics/**/stderr.txt
+backtesting/diagnostics/**/*.stdout.txt
+backtesting/diagnostics/**/*.stderr.txt
